@@ -184,6 +184,7 @@ namespace Productos
 			this.tsbSalir.Name = "tsbSalir";
 			this.tsbSalir.Size = new System.Drawing.Size(49, 22);
 			this.tsbSalir.Text = "Salir";
+			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// Productos
 			// 
