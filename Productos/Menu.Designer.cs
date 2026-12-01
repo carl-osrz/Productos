@@ -51,7 +51,8 @@ namespace Productos
 									this.gruposToolStripMenuItem});
 			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
 			this.menuStrip1.Name = "menuStrip1";
-			this.menuStrip1.Size = new System.Drawing.Size(606, 28);
+			this.menuStrip1.Padding = new System.Windows.Forms.Padding(7, 2, 0, 2);
+			this.menuStrip1.Size = new System.Drawing.Size(682, 33);
 			this.menuStrip1.TabIndex = 0;
 			this.menuStrip1.Text = "menuStrip1";
 			// 
@@ -60,13 +61,13 @@ namespace Productos
 			this.archivoToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
 									this.salirToolStripMenuItem});
 			this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-			this.archivoToolStripMenuItem.Size = new System.Drawing.Size(71, 24);
+			this.archivoToolStripMenuItem.Size = new System.Drawing.Size(84, 29);
 			this.archivoToolStripMenuItem.Text = "&Archivo";
 			// 
 			// salirToolStripMenuItem
 			// 
 			this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
-			this.salirToolStripMenuItem.Size = new System.Drawing.Size(107, 24);
+			this.salirToolStripMenuItem.Size = new System.Drawing.Size(117, 30);
 			this.salirToolStripMenuItem.Text = "&Salir";
 			this.salirToolStripMenuItem.Click += new System.EventHandler(this.SalirToolStripMenuItemClick);
 			// 
@@ -75,23 +76,25 @@ namespace Productos
 			this.gruposToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
 									this.productosToolStripMenuItem});
 			this.gruposToolStripMenuItem.Name = "gruposToolStripMenuItem";
-			this.gruposToolStripMenuItem.Size = new System.Drawing.Size(68, 24);
+			this.gruposToolStripMenuItem.Size = new System.Drawing.Size(82, 29);
 			this.gruposToolStripMenuItem.Text = "Gru&pos";
 			// 
 			// productosToolStripMenuItem
 			// 
 			this.productosToolStripMenuItem.Name = "productosToolStripMenuItem";
-			this.productosToolStripMenuItem.Size = new System.Drawing.Size(152, 24);
+			this.productosToolStripMenuItem.Size = new System.Drawing.Size(165, 30);
 			this.productosToolStripMenuItem.Text = "&Productos";
 			this.productosToolStripMenuItem.Click += new System.EventHandler(this.ProductosToolStripMenuItemClick);
 			// 
 			// Menu
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(606, 325);
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.ClientSize = new System.Drawing.Size(682, 406);
 			this.Controls.Add(this.menuStrip1);
 			this.MainMenuStrip = this.menuStrip1;
+			this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.Name = "Menu";
 			this.Text = "Menu";
 			this.menuStrip1.ResumeLayout(false);
