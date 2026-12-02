@@ -217,12 +217,7 @@ namespace Productos
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Productos";
 			this.Text = "Productos";
-			((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).EndInit();
-			this.toolStrip1.ResumeLayout(false);
-			this.toolStrip1.PerformLayout();
-			((System.ComponentModel.ISupportInitialize)(this.erpError)).EndInit();
 			this.ResumeLayout(false);
-			this.PerformLayout();
 		}
 		private System.Windows.Forms.Label lblCodigo;
 		private System.Windows.Forms.Label lblNombre;
