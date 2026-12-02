@@ -63,7 +63,7 @@ namespace Productos
 			// 
 			// txtUsuario
 			// 
-			this.txtUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.txtUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
 			this.txtUsuario.Location = new System.Drawing.Point(166, 52);
 			this.txtUsuario.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.txtUsuario.Name = "txtUsuario";
@@ -72,7 +72,7 @@ namespace Productos
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.txtContraseña.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
 			this.txtContraseña.Location = new System.Drawing.Point(166, 122);
 			this.txtContraseña.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
 			this.txtContraseña.Name = "txtContraseña";
@@ -81,7 +81,7 @@ namespace Productos
 			// 
 			// btnIngresar
 			// 
-			this.btnIngresar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.btnIngresar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
 			this.btnIngresar.Font = new System.Drawing.Font("Microsoft YaHei", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnIngresar.Location = new System.Drawing.Point(35, 196);
 			this.btnIngresar.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
@@ -96,7 +96,7 @@ namespace Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
 			this.ClientSize = new System.Drawing.Size(322, 316);
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.txtContraseña);

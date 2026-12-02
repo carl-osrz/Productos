@@ -62,10 +62,10 @@ namespace Productos
 			// dgvProductos
 			// 
 			this.dgvProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvProductos.Location = new System.Drawing.Point(16, 258);
-			this.dgvProductos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.dgvProductos.Location = new System.Drawing.Point(18, 322);
+			this.dgvProductos.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.dgvProductos.Name = "dgvProductos";
-			this.dgvProductos.Size = new System.Drawing.Size(579, 197);
+			this.dgvProductos.Size = new System.Drawing.Size(651, 246);
 			this.dgvProductos.TabIndex = 0;
 			// 
 			// toolStrip1
@@ -79,7 +79,7 @@ namespace Productos
 									this.tsbSalir});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(611, 27);
+			this.toolStrip1.Size = new System.Drawing.Size(687, 32);
 			this.toolStrip1.TabIndex = 1;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
@@ -88,7 +88,7 @@ namespace Productos
 			this.tsbAgregar.Image = ((System.Drawing.Image)(resources.GetObject("tsbAgregar.Image")));
 			this.tsbAgregar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbAgregar.Name = "tsbAgregar";
-			this.tsbAgregar.Size = new System.Drawing.Size(87, 24);
+			this.tsbAgregar.Size = new System.Drawing.Size(101, 29);
 			this.tsbAgregar.Text = "Agregar ";
 			this.tsbAgregar.Click += new System.EventHandler(this.TsbAgregarClick);
 			// 
@@ -97,7 +97,7 @@ namespace Productos
 			this.tsbConsultar.Image = ((System.Drawing.Image)(resources.GetObject("tsbConsultar.Image")));
 			this.tsbConsultar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbConsultar.Name = "tsbConsultar";
-			this.tsbConsultar.Size = new System.Drawing.Size(91, 24);
+			this.tsbConsultar.Size = new System.Drawing.Size(107, 29);
 			this.tsbConsultar.Text = "Consultar";
 			this.tsbConsultar.Click += new System.EventHandler(this.TsbConsultarClick);
 			// 
@@ -106,7 +106,7 @@ namespace Productos
 			this.tsbEliminar.Image = ((System.Drawing.Image)(resources.GetObject("tsbEliminar.Image")));
 			this.tsbEliminar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbEliminar.Name = "tsbEliminar";
-			this.tsbEliminar.Size = new System.Drawing.Size(83, 24);
+			this.tsbEliminar.Size = new System.Drawing.Size(94, 29);
 			this.tsbEliminar.Text = "Eliminar";
 			this.tsbEliminar.Click += new System.EventHandler(this.TsbEliminarClick);
 			// 
@@ -115,7 +115,7 @@ namespace Productos
 			this.tsbLimpiar.Image = ((System.Drawing.Image)(resources.GetObject("tsbLimpiar.Image")));
 			this.tsbLimpiar.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbLimpiar.Name = "tsbLimpiar";
-			this.tsbLimpiar.Size = new System.Drawing.Size(79, 24);
+			this.tsbLimpiar.Size = new System.Drawing.Size(90, 29);
 			this.tsbLimpiar.Text = "Limpiar";
 			this.tsbLimpiar.Click += new System.EventHandler(this.TsbLimpiarClick);
 			// 
@@ -124,7 +124,7 @@ namespace Productos
 			this.tsbSalir.Image = ((System.Drawing.Image)(resources.GetObject("tsbSalir.Image")));
 			this.tsbSalir.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbSalir.Name = "tsbSalir";
-			this.tsbSalir.Size = new System.Drawing.Size(58, 24);
+			this.tsbSalir.Size = new System.Drawing.Size(65, 29);
 			this.tsbSalir.Text = "Salir";
 			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
@@ -134,77 +134,86 @@ namespace Productos
 			// 
 			// lblCodigo
 			// 
-			this.lblCodigo.Location = new System.Drawing.Point(16, 55);
+			this.lblCodigo.Font = new System.Drawing.Font("Microsoft Uighur", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblCodigo.Location = new System.Drawing.Point(18, 69);
 			this.lblCodigo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblCodigo.Name = "lblCodigo";
-			this.lblCodigo.Size = new System.Drawing.Size(133, 28);
+			this.lblCodigo.Size = new System.Drawing.Size(150, 35);
 			this.lblCodigo.TabIndex = 2;
 			this.lblCodigo.Text = "Codigo";
 			// 
 			// lblNombre
 			// 
-			this.lblNombre.Location = new System.Drawing.Point(16, 95);
+			this.lblNombre.Font = new System.Drawing.Font("Microsoft Uighur", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblNombre.Location = new System.Drawing.Point(18, 119);
 			this.lblNombre.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblNombre.Name = "lblNombre";
-			this.lblNombre.Size = new System.Drawing.Size(133, 28);
+			this.lblNombre.Size = new System.Drawing.Size(169, 35);
 			this.lblNombre.TabIndex = 3;
 			this.lblNombre.Text = "Nombre del produto";
 			// 
 			// lblPrecio
 			// 
-			this.lblPrecio.Location = new System.Drawing.Point(16, 143);
+			this.lblPrecio.Font = new System.Drawing.Font("Microsoft Uighur", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblPrecio.Location = new System.Drawing.Point(18, 179);
 			this.lblPrecio.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblPrecio.Name = "lblPrecio";
-			this.lblPrecio.Size = new System.Drawing.Size(133, 28);
+			this.lblPrecio.Size = new System.Drawing.Size(150, 35);
 			this.lblPrecio.TabIndex = 4;
 			this.lblPrecio.Text = "Precio";
 			// 
 			// lblStock
 			// 
-			this.lblStock.Location = new System.Drawing.Point(16, 187);
+			this.lblStock.Font = new System.Drawing.Font("Microsoft Uighur", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblStock.Location = new System.Drawing.Point(18, 234);
 			this.lblStock.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblStock.Name = "lblStock";
-			this.lblStock.Size = new System.Drawing.Size(133, 28);
+			this.lblStock.Size = new System.Drawing.Size(150, 35);
 			this.lblStock.TabIndex = 5;
 			this.lblStock.Text = "Stock";
 			// 
 			// txtCodigo
 			// 
-			this.txtCodigo.Location = new System.Drawing.Point(183, 52);
-			this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.txtCodigo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.txtCodigo.Location = new System.Drawing.Point(206, 65);
+			this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtCodigo.Name = "txtCodigo";
-			this.txtCodigo.Size = new System.Drawing.Size(132, 22);
+			this.txtCodigo.Size = new System.Drawing.Size(148, 26);
 			this.txtCodigo.TabIndex = 7;
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(183, 91);
-			this.txtNombre.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.txtNombre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.txtNombre.Location = new System.Drawing.Point(206, 114);
+			this.txtNombre.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtNombre.Name = "txtNombre";
-			this.txtNombre.Size = new System.Drawing.Size(132, 22);
+			this.txtNombre.Size = new System.Drawing.Size(148, 26);
 			this.txtNombre.TabIndex = 8;
 			// 
 			// txtPrecio
 			// 
-			this.txtPrecio.Location = new System.Drawing.Point(183, 139);
-			this.txtPrecio.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.txtPrecio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.txtPrecio.Location = new System.Drawing.Point(206, 174);
+			this.txtPrecio.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtPrecio.Name = "txtPrecio";
-			this.txtPrecio.Size = new System.Drawing.Size(132, 22);
+			this.txtPrecio.Size = new System.Drawing.Size(148, 26);
 			this.txtPrecio.TabIndex = 9;
 			// 
 			// txtStock
 			// 
-			this.txtStock.Location = new System.Drawing.Point(183, 183);
-			this.txtStock.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.txtStock.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+			this.txtStock.Location = new System.Drawing.Point(206, 229);
+			this.txtStock.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtStock.Name = "txtStock";
-			this.txtStock.Size = new System.Drawing.Size(132, 22);
+			this.txtStock.Size = new System.Drawing.Size(148, 26);
 			this.txtStock.TabIndex = 10;
 			// 
 			// Productos
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(611, 481);
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+			this.ClientSize = new System.Drawing.Size(687, 601);
 			this.Controls.Add(this.txtStock);
 			this.Controls.Add(this.txtPrecio);
 			this.Controls.Add(this.txtNombre);
@@ -215,7 +224,7 @@ namespace Productos
 			this.Controls.Add(this.lblCodigo);
 			this.Controls.Add(this.toolStrip1);
 			this.Controls.Add(this.dgvProductos);
-			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "Productos";
 			this.Text = "Productos";
 			((System.ComponentModel.ISupportInitialize)(this.dgvProductos)).EndInit();
